@@ -109,10 +109,10 @@ Text: White
 Here’s how the Toggle Theme App looks 👇  
 
 ### 🌞 Light Mode
-![Light Mode Screenshot](./lightmode.png)
+![Light Mode Screenshot](./public/lightmode.png)
 
 ### 🌙 Dark Mode
-![Dark Mode Screenshot](./darkmode.png)
+![Dark Mode Screenshot](./public/darkmode.png)
 
 ---
 
