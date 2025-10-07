@@ -1,70 +1,126 @@
-# Getting Started with Create React App
+# 🌗 Toggle Theme App (Light & Dark Mode)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and beginner-friendly React project that demonstrates how to use the **Context API** to toggle between **Light** and **Dark** themes.  
+This project helps understand **global state management** in React without using external libraries.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 🌐 Live Demo
 
-### `npm start`
+You can try the Toggle Theme App live here:  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+[🔗 View Live Project](https://kptoggletheme.netlify.app/)  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+> Click the link above to see the app in action and switch between Light and Dark themes.
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Features
 
-### `npm run build`
+- 🌞 Toggle between **Light** and **Dark** themes  
+- 🧩 Built using **React Context API** (no prop drilling)  
+- 💡 Simple and clean component structure  
+- 🎨 Styled with **basic CSS** (no frameworks)  
+- 🧠 Great for beginners learning React state management
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Tech Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **React.js**  
+- **Context API**  
+- **CSS**
 
-### `npm run eject`
+---
+## 📂 Folder Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+toggle-theme-app/
+├── src/
+│ ├── components/
+│ │ └── ThemeButton.js
+│ ├── context/
+│ │ └── ThemeContext.js
+│ ├── App.js
+│ ├── index.js
+│ └── App.css
+├── package.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+## ⚙️ How to Run the Project
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. **Clone this repository**
+   ```bash
+   git clone https://github.com/your-username/toggle-theme-app.git
+   ```
+2. **Navigate to the project folder**
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```bash
+cd toggle-theme-app
 
-### Code Splitting
+```
+3. **Install dependencies**
+```bash
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```
+4. **Start the development server**
+```bash
+npm start
+```
+5. **Open your browser and visit**
 
-### Analyzing the Bundle Size
+👉 http://localhost:3000
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+## 🎯 Learning Objectives
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Through this project, you will learn:
 
-### Advanced Configuration
+- How to create and use Context API in React
+- How to share data globally without prop drilling
+- How to use useContext and useState hooks effectively
+- How to structure a simple React app with reusable components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+## 🧠 Example Preview
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Light Mode**
 
-### `npm run build` fails to minify
+Background: White
+Text: Black
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Dark Mode**
+
+Background: Black
+Text: White
+
+---
+
+
+
+## 🖼️ Project Screenshot
+
+Here’s how the Toggle Theme App looks 👇  
+
+### 🌞 Light Mode
+![Light Mode Screenshot](./lightmode.png)
+
+### 🌙 Dark Mode
+![Dark Mode Screenshot](./darkmode.png)
+
+---
+
+## 💬 Author
+
+**Krishna Kumar**  
+
+💻 [Portfolio](https://erkrishnapandit.netlify.app/)  
+🔗 [LinkedIn](https://www.linkedin.com/in/erkrishnapandit/)  
+📸 [Instagram](https://www.instagram.com/er.krishnapandit/)
+
