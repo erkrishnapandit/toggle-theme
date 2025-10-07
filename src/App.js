@@ -1,23 +1,18 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useContext } from "react";
+import "./App.css";
+import { ThemeContext } from "./context/ThemeContext";
+import ThemeButton from "./components/ThemeButton";
 
 function App() {
+  const { isDarkMode } = useContext(ThemeContext);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className={isDarkMode ? "app dark" : "app light"}>
+      <div className="container">
+        <h1>{isDarkMode ? "Dark Mode" : "Light Mode"}</h1>
+        <p>React Context API to manage the theme.</p>
+        <ThemeButton />
+      </div>
     </div>
   );
 }
